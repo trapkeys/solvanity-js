@@ -1,0 +1,16 @@
+{
+    "name": "solana-vanity-generator",
+    "version": "1.0.0",
+    "description": "High-performance Solana vanity address generator",
+    "main": "vanity_generator.js",
+    "scripts": {
+        "start": "node vanity_generator.js"
+    },
+    "dependencies": {
+        "@solana/web3.js": "^1.87.6",
+        "better-sqlite3": "^9.2.2"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
